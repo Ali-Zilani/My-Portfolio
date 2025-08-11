@@ -1,0 +1,467 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mohd Ali Zilani</title>
+    <link
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <!-- Background Animation Elements -->
+    <div class="bg-animation">
+      <div class="floating-shapes">
+        <div class="shape shape-1"></div>
+        <div class="shape shape-2"></div>
+        <div class="shape shape-3"></div>
+        <div class="shape shape-4"></div>
+        <div class="shape shape-5"></div>
+      </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+      <div class="nav-container">
+        <div class="logo">Portfolio</div>
+        <ul class="nav-links">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#education">Education</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#achievements">Achievements</a></li>
+        </ul>
+        <button class="theme-toggle" onclick="toggleTheme()">
+          <i class="fas fa-moon"></i>
+        </button>
+        <button class="mobile-menu">
+          <i class="fas fa-bars"></i>
+        </button>
+      </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+      <div class="hero-bg-overlay"></div>
+      <div class="container">
+        <div class="hero-content">
+          <div class="hero-text">
+            <h1>Mohd Ali Zilani</h1>
+            <p class="subtitle">a Learner and Developer</p>
+            <p class="description">
+              NIT Warangal 2025 graduate | Passionate about Competitive
+              Programming & Scalable backend development | Solved 2000+ DSA
+              problems | Always eager to learn and build impactful softwares.
+            </p>
+            <div class="hero-buttons">
+              <a href="#projects" class="btn btn-primary">
+                <i class="fas fa-code"></i> View Projects
+              </a>
+              <a href="#about" class="btn btn-secondary">
+                <i class="fas fa-user"></i> About Me
+              </a>
+            </div>
+          </div>
+          <div class="hero-image">
+            <div class="profile-container">
+              <img
+                src="./FinalPassPort_img_Zilani.png"
+                alt="Mohd Ali Zilani"
+                class="profile-image"
+              />
+              <div class="profile-ring"></div>
+              <div class="profile-glow"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section about-section">
+      <div class="container">
+        <h2 class="section-title fade-in">About Me</h2>
+        <div class="about-content">
+          <div class="about-image fade-in">
+            <div class="about-image-container">
+              <img
+                src="./FinalPassPort_img_Zilani.png"
+                alt="Mohd Ali Zilani - About"
+                class="about-img"
+              />
+              <div class="about-image-overlay"></div>
+            </div>
+          </div>
+          <div class="about-text fade-in">
+            <h3>Full Stack Developer and Learner</h3>
+            <p>
+              I'm a passionate technology enthusiast pursued Chemical
+              Engineering at NIT Warangal with a minor in
+              <strong>Electronics and Communication Engineering</strong>. My
+              journey combines the analytical thinking of engineering with the
+              creativity of web development.
+            </p>
+            <p>
+              With a strong foundation in
+              <strong>data structures and algorithms</strong>, and full-stack
+              development, I create robust and <strong>scalable</strong> web
+              applications using modern technologies like
+              <strong>MERN stack</strong>. I'm constantly learning and adapting
+              to new technologies while maintaining a focus on clean, efficient
+              code.
+            </p>
+            <div class="contact-info">
+              <div class="contact-item">
+                <i class="fas fa-phone"></i>
+                <span>+91-8858935120</span>
+              </div>
+              <div class="contact-item">
+                <i class="fas fa-envelope"></i>
+                <span>moalizilani@gmail.com</span>
+              </div>
+              <div class="contact-item">
+                <i class="fas fa-map-marker-alt"></i>
+                <span>NIT Warangal</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education Section -->
+    <section id="education" class="section">
+      <div class="container">
+        <h2 class="section-title fade-in">Education</h2>
+        <div class="education-grid">
+          <div class="education-item fade-in">
+            <h3>Bachelor of Technology - Chemical Engineering</h3>
+            <p class="institution">
+              National Institute of Technology, Warangal
+            </p>
+            <div class="details">
+              <span><i class="fas fa-calendar"></i> 2021-2025</span>
+              <span><i class="fas fa-star"></i> CGPA: 7.57</span>
+            </div>
+          </div>
+          <div class="education-item fade-in">
+            <h3>Minor - Electronics and Communication Engineering</h3>
+            <p class="institution">
+              National Institute of Technology, Warangal
+            </p>
+            <div class="details">
+              <span><i class="fas fa-calendar"></i> 2022-2025</span>
+              <span class="cgpa-highlight"
+                ><i class="fas fa-star"></i> CGPA: 7.5</span
+              >
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section">
+      <div class="container">
+        <h2 class="section-title fade-in">Featured Projects</h2>
+        <div class="projects-grid">
+          <div class="project-card fade-in">
+            <div class="project-icon">
+              <i class="fas fa-vote-yea"></i>
+            </div>
+            <h3>
+              Secure Voting System
+              <span class="year">2024</span>
+            </h3>
+            <p>
+              Developed a scalable backend voting system using Node.js,
+              Express.js, and MongoDB with RESTful API design principles.
+              Implemented robust user authentication and authorization using
+              JSON Web Tokens (JWT) with secure hashed credential storage.
+            </p>
+            <p>
+              <strong>Key Features:</strong> Single-vote-per-user enforcement,
+              real-time candidate management for admins, secure SDLC practices,
+              and enhanced system security.
+            </p>
+            <div class="project-tech">
+              <span class="tech-tag">Node.js</span>
+              <span class="tech-tag">Express.js</span>
+              <span class="tech-tag">MongoDB</span>
+              <span class="tech-tag">JWT</span>
+              <span class="tech-tag">REST API</span>
+            </div>
+          </div>
+
+          <div class="project-card fade-in">
+            <div class="project-icon">
+              <i class="fas fa-blog"></i>
+            </div>
+            <h3>
+              KnowledgeFlow
+              <span class="year">2024</span>
+            </h3>
+            <p>
+              Built a fully responsive multi-page blogging platform using MERN
+              stack, demonstrating comprehensive full-stack development
+              expertise. Implemented complete CRUD functionality for user posts
+              with secure API endpoints and database integration.
+            </p>
+            <p>
+              <strong>Key Features:</strong> Robust authentication using JWT,
+              React Router for dynamic navigation, Context API for global state
+              management, and responsive design.
+            </p>
+            <div class="project-tech">
+              <span class="tech-tag">React</span>
+              <span class="tech-tag">Node.js</span>
+              <span class="tech-tag">Express.js</span>
+              <span class="tech-tag">MongoDB</span>
+              <span class="tech-tag">JWT</span>
+            </div>
+          </div>
+
+          <div class="project-card fade-in">
+            <div class="project-icon">
+              <i class="fas fa-globe"></i>
+            </div>
+            <h3>
+              World Atlas
+              <span class="year">2024</span>
+            </h3>
+            <p>
+              Developed a multi-page responsive web application using ReactJS to
+              help travelers explore countries' facts, capitals, languages, and
+              more. Implemented real-time data fetching from public APIs using
+              Axios for comprehensive country information.
+            </p>
+            <p>
+              <strong>Key Features:</strong> Advanced search and filter
+              functionalities, smooth dynamic navigation, responsive design, and
+              real-time API integration.
+            </p>
+            <div class="project-tech">
+              <span class="tech-tag">React</span>
+              <span class="tech-tag">Axios</span>
+              <span class="tech-tag">React Router</span>
+              <span class="tech-tag">REST API</span>
+              <span class="tech-tag">Responsive Design</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section">
+      <div class="container">
+        <h2 class="section-title fade-in">Technical Skills</h2>
+        <div class="skills-container">
+          <div class="skill-category fade-in">
+            <h3><i class="fas fa-code"></i> Programming Languages</h3>
+            <div class="skills-list">
+              <span class="skill-item">JavaScript</span>
+              <span class="skill-item">C++</span>
+              <span class="skill-item">HTML5</span>
+              <span class="skill-item">CSS3</span>
+            </div>
+          </div>
+
+          <div class="skill-category fade-in">
+            <h3><i class="fas fa-layer-group"></i> Full Stack Development</h3>
+            <div class="skills-list">
+              <span class="skill-item">MongoDB</span>
+              <span class="skill-item">Express.js</span>
+              <span class="skill-item">React.js</span>
+              <span class="skill-item">Node.js</span>
+              <span class="skill-item">REST APIs</span>
+              <span class="skill-item">JWT Authentication</span>
+            </div>
+          </div>
+
+          <div class="skill-category fade-in">
+            <h3><i class="fas fa-tools"></i> Tools & Technologies</h3>
+            <div class="skills-list">
+              <span class="skill-item">Visual Studio Code</span>
+              <span class="skill-item">Git & GitHub</span>
+              <span class="skill-item">Postman</span>
+              <span class="skill-item">npm</span>
+              <span class="skill-item">Responsive Design</span>
+            </div>
+          </div>
+
+          <div class="skill-category fade-in">
+            <h3><i class="fas fa-book"></i> Core Computer Science</h3>
+            <div class="skills-list">
+              <span class="skill-item">Data Structures</span>
+              <span class="skill-item">Algorithms</span>
+              <span class="skill-item">OOP</span>
+              <span class="skill-item">Operating Systems</span>
+              <span class="skill-item">DBMS</span>
+              <span class="skill-item">Software Engineering</span>
+            </div>
+          </div>
+
+          <div class="skill-category fade-in">
+            <h3><i class="fas fa-rocket"></i> Development Methodologies</h3>
+            <div class="skills-list">
+              <span class="skill-item">Software Testing</span>
+              <span class="skill-item">SDLC</span>
+              <span class="skill-item">Agile</span>
+              <span class="skill-item">Scrum</span>
+              <span class="skill-item">Version Control</span>
+            </div>
+          </div>
+
+          <div class="skill-category fade-in">
+            <h3><i class="fas fa-users"></i> Soft Skills</h3>
+            <div class="skills-list">
+              <span class="skill-item">Problem Solving</span>
+              <span class="skill-item">Time Management</span>
+              <span class="skill-item">Team Collaboration</span>
+              <span class="skill-item">Communication</span>
+              <span class="skill-item">Leadership</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Achievements Section -->
+    <section id="achievements" class="section">
+      <div class="container">
+        <h2 class="section-title fade-in">Achievements & Certifications</h2>
+
+        <div class="achievements-grid">
+          <div class="achievement-card fade-in">
+            <div class="achievement-icon">
+              <i class="fas fa-star"></i>
+            </div>
+            <h3>HackerRank 5-Star</h3>
+            <p>
+              Achieved 5-star rating in problem solving on HackerRank platform,
+              demonstrating strong algorithmic skills
+            </p>
+          </div>
+
+          <div class="achievement-card fade-in">
+            <div class="achievement-icon">
+              <i class="fas fa-trophy"></i>
+            </div>
+            <h3>LeetCode Knight Badge</h3>
+            <p>
+              Secured top 5% ranking among global coders by participating in
+              weekly LeetCode contests
+            </p>
+          </div>
+
+          <div class="achievement-card fade-in">
+            <div class="achievement-icon">
+              <i class="fas fa-medal"></i>
+            </div>
+            <h3>GeeksForGeeks 4-Star</h3>
+            <p>
+              Achieved 4-star rating on GeeksForGeeks by competing in weekly
+              coding contests
+            </p>
+          </div>
+
+          <div class="achievement-card fade-in">
+            <div class="achievement-icon">
+              <i class="fas fa-award"></i>
+            </div>
+            <h3>Contest Rank #112</h3>
+            <p>
+              Secured 112th rank in GeeksForGeeks weekly coding contest 170,
+              showcasing competitive programming skills
+            </p>
+          </div>
+
+          <div class="achievement-card fade-in">
+            <div class="achievement-icon">
+              <i class="fas fa-certificate"></i>
+            </div>
+            <h3>Web Development Bootcamp</h3>
+            <p>
+              Completed comprehensive Web Development Bootcamp certification
+              from Udemy
+            </p>
+          </div>
+
+          <div class="achievement-card fade-in">
+            <div class="achievement-icon">
+              <i class="fas fa-code"></i>
+            </div>
+            <h3>Deep Dive in C++</h3>
+            <p>
+              Completed advanced C++ programming course from Udemy,
+              strengthening foundational programming skills
+            </p>
+          </div>
+        </div>
+
+        <div class="responsibility-section fade-in">
+          <div class="responsibility-card">
+            <h3><i class="fas fa-user-tie"></i> Position of Responsibility</h3>
+            <p class="institution">Class Review Committee Member</p>
+            <p class="responsibility-description">
+              Gathered feedback from classmates on courses and instructors,
+              facilitating discussions with professors to address and resolve
+              academic concerns. Demonstrated leadership and communication
+              skills in bridging student-faculty relations.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container">
+        <div class="social-links">
+          <a
+            href="mailto:moalizilani@gmail.com"
+            class="social-link"
+            title="Email"
+          >
+            <i class="fas fa-envelope"></i>
+          </a>
+          <a
+            href="https://github.com/yourusername"
+            class="social-link"
+            title="GitHub"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <i class="fab fa-github"></i>
+          </a>
+          <a
+            href="https://linkedin.com/in/alizilani43"
+            class="social-link"
+            title="LinkedIn"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <i class="fab fa-linkedin"></i>
+          </a>
+          <a href="tel:+918858935120" class="social-link" title="Phone">
+            <i class="fas fa-phone"></i>
+          </a>
+        </div>
+        <p class="footer-text">
+          Ready to collaborate on innovative projects and bring ideas to life
+          through code.
+        </p>
+        <p class="footer-copyright">
+          © 2025 Mohd Ali Zilani. Built with passion and modern web
+          technologies.
+        </p>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
